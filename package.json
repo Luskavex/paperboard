@@ -1,0 +1,9 @@
+{
+  "name": "paperboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An offline kanban board in plain HTML, CSS and JavaScript.",
+  "scripts": { "test": "node --test test/" },
+  "license": "MIT"
+}
